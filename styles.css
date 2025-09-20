@@ -1,0 +1,89 @@
+html,
+body {
+  height: 100%;
+  margin: 0;
+  overflow-x: hidden;
+}
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #ffffff;
+}
+header {
+  background-color: #c496b9;
+  color: white;
+  text-align: center;
+  padding: 1em 0;
+}
+.MyPhoto {
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 300px;
+  height: 400px;
+  transition: transform 0.3s ease;
+  &:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+  }
+}
+section {
+  margin: 2em;
+  padding: 1em;
+  background-color: rgb(250, 218, 234);
+  border-radius: 20px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  width: 900px;
+  float: left;
+  transition: box-shadow 0.3s ease;
+
+  &:hover {
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
+  }
+}
+.about {
+  height: 700px;
+  width: 500px;
+}
+.projects {
+  height: 465px;
+}
+.contacts {
+  height: 137px;
+}
+.link1,
+.link2,
+.link3 {
+  text-decoration: none;
+  color: rgb(0, 0, 0);
+  background-color: transparent;
+  cursor: pointer;
+  border: 2px solid #ffffff;
+  padding: 5px 50px;
+  border-radius: 5px;
+  transition: 0.6s;
+  &:hover {
+    background-color: #c496b9;
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  }
+}
+.link2,
+.link3 {
+  margin: 80px;
+  text-align: center;
+}
+footer {
+  padding: 20px 0;
+  text-align: center;
+  margin-top: 48.7%;
+  background-color: #b98cae;
+  padding: 20px;
+}
+.copyright {
+  font-size: 14px;
+  color: #ffffff;
+}
